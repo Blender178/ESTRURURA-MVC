@@ -1,0 +1,11 @@
+{
+    "name": "yukine/mvc",
+    "description": "estrutura mvc",
+    "authors": [
+        {
+            "name": "yukinedark",
+            "email": "blenderwall33@gmail.com"
+        }
+    ],
+    "require": {}
+}
